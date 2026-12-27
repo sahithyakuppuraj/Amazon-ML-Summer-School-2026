@@ -31,4 +31,4 @@ This repository contains my Week 1 learning activities and baseline assessment f
 
 ## Progress
 
-Week 1: Project setup in progress.
+Week 1: Baseline assessment completed and GitHub repository setup in progress.
